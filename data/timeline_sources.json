@@ -1,0 +1,72 @@
+{
+  "1990": [
+    {
+      "title": "FoodService — Календарь McDonald’s в России",
+      "url": "https://www.cafe-future.ru/archive/kalendar-mcdonald-s-v-rossii/",
+      "supports": "Первый ресторан открылся на Пушкинской площади 31 января 1990 года; производство в Солнцеве."
+    }
+  ],
+  "1993": [
+    {
+      "title": "The Moscow Times — McDonald’s to Launch Two New Restaurants (13 мая 1993)",
+      "url": "https://www.themoscowtimes.com/archive/mcdonalds-to-launch-two-new-restaurants",
+      "supports": "Второй ресторан на Огарёва и третий на Арбате."
+    },
+    {
+      "title": "«Коммерсантъ» — Наина Ельцина открыла третий в Москве McDonald’s",
+      "url": "https://www.kommersant.ru/doc/52755",
+      "supports": "Открытие ресторана на Старом Арбате."
+    }
+  ],
+  "2003": [
+    {
+      "title": "NEWSru — 52 ресторана McDonald’s в Москве на 28 июля 2003 года",
+      "url": "https://classic.newsru.com/finance/28jul2003/mcd.html",
+      "supports": "Количество работавших ресторанов в Москве на указанную дату; статья сообщает 103 ресторана в 29 городах России."
+    },
+    {
+      "title": "FoodService — Календарь McDonald’s в России",
+      "url": "https://www.cafe-future.ru/archive/kalendar-mcdonald-s-v-rossii/",
+      "supports": "30 мая 2003 года сотый ресторан российской сети открылся в Москве возле метро «Тульская»; первое McCafe в России открылось на Арбате в декабре 2002."
+    },
+    {
+      "title": "Протокол ГМЭК № 5/30-96 от 29.08.1996",
+      "url": "https://www.kontur-extern.ru/info/normativ/document/1/57052-protokol-zasedaniya-gmek-ot-29-08-96-n-5-30-96",
+      "supports": "Три московских адреса ресторанов McDonald’s: Ярославское шоссе, владение 3; Большая Дорогомиловская, владение 3; Большая Серпуховская, 4/3."
+    },
+    {
+      "title": "«Коммерсантъ» — ресторан на проспекте Мира, 39 (23.08.1995)",
+      "url": "https://www.kommersant.ru/doc/115749",
+      "supports": "Публикация 1995 года с адресом ресторана."
+    },
+    {
+      "title": "Правительство Москвы — районный перечень ресторанов (2013/2018)",
+      "url": "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf",
+      "supports": "Для ресторанов на Маршала Катукова, 19 и Боровском шоссе, 38 указаны годы открытия 2001 и 2002 соответственно."
+    },
+    {
+      "title": "«Звёздный бульвар», № 2/2002 — открытие McDonald’s у ВВЦ",
+      "url": "https://zbulvar.ru/wp-content/uploads/2015/11/2_2002.pdf#page=5",
+      "supports": "Районная публикация подтверждает открытие ресторана возле ВВЦ в 2002 году; точный адрес в заметке не указан."
+    },
+    {
+      "title": "АиФ Архив — ресторан на улице Покрышкина (23.10.2002)",
+      "url": "https://archive.aif.ru/archive/1710335",
+      "supports": "Подтверждает наличие ресторана McDonald’s на улице Покрышкина в 2002 году."
+    }
+  ],
+  "2021": [
+    {
+      "title": "Правила акции McDonald’s — адресный перечень участников от 14 июня 2021 года",
+      "url": "https://s3.t2.ru/ds-site/bcc_media/content/dokumenty/makdonalds-gett-karo-m3180005.pdf",
+      "supports": "Рабочая адресная выборка для московского среза сети."
+    }
+  ],
+  "2022": [
+    {
+      "title": "Interfax — New owner of McDonald’s business in Russia begins opening restaurants under Vkusno i tochka (14 июня 2022)",
+      "url": "https://interfax.com/newsroom/top-stories/80144/",
+      "supports": "Первая волна открытий новой сети."
+    }
+  ]
+}

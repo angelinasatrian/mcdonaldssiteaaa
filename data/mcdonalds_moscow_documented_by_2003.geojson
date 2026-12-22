@@ -1,0 +1,260 @@
+{
+  "type": "FeatureCollection",
+  "name": "mcdonalds_moscow_documented_locations_by_2003",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "city_count": 52,
+    "city_count_date": "2003-07-28",
+    "mapped_restaurant_locations": 12,
+    "full_address_register_found": false,
+    "note": "Documented subset, not a complete list of all 52 restaurants. Coordinates of some points are approximate."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.603058,
+          55.764706
+        ]
+      },
+      "properties": {
+        "id": "pushkin",
+        "name": "Первый ресторан McDonald’s в СССР",
+        "address": "Большая Бронная улица, 29 · Пушкинская площадь",
+        "kind": "restaurant",
+        "note": "31 января 1990 года здесь открылся первый ресторан McDonald’s в СССР.",
+        "record_no": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.610623,
+          55.75912
+        ]
+      },
+      "properties": {
+        "id": "ogareva",
+        "name": "Второй московский ресторан",
+        "address": "Бывшая улица Огарёва · современная адресация: Газетный переулок",
+        "kind": "restaurant",
+        "note": "Второй московский ресторан открылся в июне 1993 года в офисном комплексе на углу Огарёва и Тверской.",
+        "record_no": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.58421,
+          55.74742
+        ]
+      },
+      "properties": {
+        "id": "arbat",
+        "name": "Ресторан на Старом Арбате",
+        "address": "Улица Арбат, 50/52",
+        "kind": "restaurant",
+        "note": "Третий московский ресторан открылся 3 июля 1993 года. В декабре 2002 года здесь же появилось первое McCafe в России.",
+        "record_no": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.632898,
+          55.780988
+        ]
+      },
+      "properties": {
+        "id": "mira39",
+        "name": "Ресторан на проспекте Мира",
+        "address": "Проспект Мира, 39 · адрес в публикации 1995 года",
+        "kind": "restaurant",
+        "openedYear": 1995,
+        "evidence": "address_and_restaurant_review_1995",
+        "accuracy": "точка здания; координата адресной привязки",
+        "note": "В августе 1995 года «Коммерсантъ» опубликовал обзор нового ресторана по адресу проспект Мира, 39. Координата привязана к адресу здания.",
+        "record_no": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.674858,
+          55.852218
+        ]
+      },
+      "properties": {
+        "id": "yaroslavskoe3",
+        "name": "Ресторан на Ярославском шоссе",
+        "address": "Ярославское шоссе, владение 3",
+        "kind": "restaurant",
+        "openedYear": null,
+        "evidence": "restaurant_address_in_1996_official_protocol",
+        "accuracy": "приблизительная адресная привязка внутри владения",
+        "note": "Адрес указан среди московских ресторанов McDonald’s в протоколе Государственной межведомственной экспертной комиссии от 29 августа 1996 года. Координата указывает на район владения 3, не на подтверждённый вход.",
+        "record_no": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.562,
+          55.746
+        ]
+      },
+      "properties": {
+        "id": "dorogomilovskaya3",
+        "name": "Ресторан на Большой Дорогомиловской",
+        "address": "Большая Дорогомиловская улица, владение 3",
+        "kind": "restaurant",
+        "openedYear": null,
+        "evidence": "restaurant_address_in_1996_official_protocol",
+        "accuracy": "приблизительная точка по адресу владения",
+        "note": "Адрес указан среди московских ресторанов McDonald’s в протоколе Государственной межведомственной экспертной комиссии от 29 августа 1996 года. Координата приблизительная: адрес источника — владение 3, а точный корпус и вход не установлены.",
+        "record_no": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.623798,
+          55.729037
+        ]
+      },
+      "properties": {
+        "id": "serpukhovskaya43",
+        "name": "Ресторан на Большой Серпуховской",
+        "address": "Большая Серпуховская улица, 4/3",
+        "kind": "restaurant",
+        "openedYear": null,
+        "evidence": "restaurant_address_in_1996_official_protocol",
+        "accuracy": "адресная точка здания",
+        "note": "Адрес указан среди московских ресторанов McDonald’s в протоколе Государственной межведомственной экспертной комиссии от 29 августа 1996 года. Координата — адресная привязка здания.",
+        "record_no": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.409331,
+          55.807081
+        ]
+      },
+      "properties": {
+        "id": "katukova19",
+        "name": "Ресторан на улице Маршала Катукова",
+        "address": "Улица Маршала Катукова, 19",
+        "kind": "restaurant",
+        "openedYear": 2001,
+        "evidence": "moscow_district_inventory_opening_year_2001",
+        "accuracy": "адресная точка; точность входа не гарантируется",
+        "note": "В инвентаризационном перечне Правительства Москвы для ресторана по адресу Маршала Катукова, 19 указан год открытия — 2001. Координата адресная.",
+        "record_no": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.351621,
+          55.638377
+        ]
+      },
+      "properties": {
+        "id": "borovskoe38",
+        "name": "Ресторан на Боровском шоссе",
+        "address": "Боровское шоссе, 38",
+        "kind": "restaurant",
+        "openedYear": 2002,
+        "evidence": "moscow_district_inventory_opening_year_2002",
+        "accuracy": "адресная точка; точность входа не гарантируется",
+        "note": "В инвентаризационном перечне Правительства Москвы для ресторана по адресу Боровское шоссе, 38 указан год открытия — 2002. Координата адресная.",
+        "record_no": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.642411,
+          55.82757
+        ]
+      },
+      "properties": {
+        "id": "vvc2002",
+        "name": "Ресторан у ВВЦ",
+        "address": "Проспект Мира, 123А · район ВВЦ",
+        "kind": "event",
+        "openedYear": 2002,
+        "evidence": "local_press_opening_near_vvc_2002_address_matched_to_later_listing",
+        "accuracy": "приблизительная точка района открытия",
+        "note": "В выпуске районной газеты «Звёздный бульвар» за 2002 год описано открытие нового McDonald’s возле ВВЦ. Адрес Проспект Мира, 123А сопоставлен с более поздним описанием ресторана у ВВЦ; координата обозначает район, а не гарантированное здание.",
+        "record_no": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.481095,
+          55.664176
+        ]
+      },
+      "properties": {
+        "id": "pokryshkina2",
+        "name": "Ресторан на улице Покрышкина",
+        "address": "Улица Покрышкина, 2",
+        "kind": "restaurant",
+        "openedYear": null,
+        "evidence": "restaurant_address_documented_in_2002_press",
+        "accuracy": "адресная точка; точность входа не гарантируется",
+        "note": "Архивная публикация 2002 года подтверждает существование ресторана McDonald’s на улице Покрышкина. Точный год открытия не установлен; координата адресная.",
+        "record_no": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.622091,
+          55.708734
+        ]
+      },
+      "properties": {
+        "id": "tulskaya",
+        "name": "100-й ресторан McDonald’s в России",
+        "address": "Большая Тульская улица, 13 · район метро «Тульская»",
+        "kind": "event",
+        "highlight": true,
+        "note": "30 мая 2003 года в Москве, возле метро «Тульская», открылся сотый ресторан McDonald’s в России. Исторический календарь указывает район, а не номер дома; адресная привязка к Большой Тульской, 13 основана на картографической записи бывшего ресторана McDonald’s по этому адресу. Координата относится к зданию, а не к точному входу.",
+        "record_no": 12
+      }
+    }
+  ]
+}

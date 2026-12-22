@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "name": "mcdonalds_russia_100th_moscow_2003",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "100-й ресторан McDonald’s в России",
+        "historical_date": "2003-05-30",
+        "network_rank": 100,
+        "address": "Москва, Большая Тульская улица, 13",
+        "historical_location_note": "Исторический календарь указывает район метро «Тульская»; адресная привязка к зданию по картографической записи бывшего McDonald’s по этому адресу.",
+        "coordinate_quality": "address-level building point; entrance not verified",
+        "highlight": "100-й ресторан российской сети"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.622091,
+          55.708734
+        ]
+      }
+    }
+  ]
+}

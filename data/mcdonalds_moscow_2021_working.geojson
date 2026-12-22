@@ -1,0 +1,3232 @@
+{
+  "type": "FeatureCollection",
+  "name": "mcdonalds_moscow_2021_working",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "McDonald’s",
+        "address": "ул. Большая Бронная, д. 29",
+        "postal_code": "123104",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.603058,
+          55.764706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "McDonald’s",
+        "address": "Газетный переулок, д. 17",
+        "postal_code": "125009",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61761,
+          55.75438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "McDonald’s",
+        "address": "ул. Арбат, д. 52, стр. 1",
+        "postal_code": "119002",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.58421,
+          55.74742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "McDonald’s",
+        "address": "ул. Русаковская, д. 26",
+        "postal_code": "107014",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67977,
+          55.78941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "McDonald’s",
+        "address": "проспект Мира, д. 39А",
+        "postal_code": "129110",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6329,
+          55.781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "McDonald’s",
+        "address": "ул. Красная Пресня, д. 31",
+        "postal_code": "123022",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.563371,
+          55.762308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "McDonald’s",
+        "address": "Ленинградское шоссе, д. 63, корп. 1",
+        "postal_code": "125445",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.46266,
+          55.86544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "McDonald’s",
+        "address": "ул. Большая Дорогомиловская, д. 8А",
+        "postal_code": "121059",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.566222,
+          55.745956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "McDonald’s",
+        "address": "Ярославское шоссе, вл. 3, стр. 1",
+        "postal_code": "129337",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.676247,
+          55.851473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "McDonald’s",
+        "address": "ул. Большая Ордынка, д. 21, стр. 2",
+        "postal_code": "115035",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62534,
+          55.74048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "McDonald’s",
+        "address": "ул. Большая Серпуховская, д. 4/3",
+        "postal_code": "115093",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62379,
+          55.72874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "McDonald’s",
+        "address": "ул. Большая Семёновская, д. 26",
+        "postal_code": "107023",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.70659,
+          55.78216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "McDonald’s",
+        "address": "ул. Маросейка, д. 9/2, стр. 1",
+        "postal_code": "101000",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.63416,
+          55.76069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "McDonald’s",
+        "address": "Каширское шоссе, д. 61/15",
+        "postal_code": "115563",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.718269,
+          55.612199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "McDonald’s",
+        "address": "Волгоградский проспект, д. 24, стр. 2",
+        "postal_code": "109316",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.679815,
+          55.727112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "McDonald’s",
+        "address": "Волоколамское шоссе, д. 90, корп. 2",
+        "postal_code": "125310",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.43596,
+          55.8243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "McDonald’s",
+        "address": "ул. Покрышкина, д. 2",
+        "postal_code": "119602",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.481095,
+          55.664176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "McDonald’s",
+        "address": "г. Зеленоград, Панфиловский проспект, д. 2",
+        "postal_code": "124460",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.17605,
+          55.97434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "name": "McDonald’s",
+        "address": "шоссе Энтузиастов, вл. 63, стр. 1",
+        "postal_code": "105568",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.82827,
+          55.75459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "McDonald’s",
+        "address": "Щёлковское шоссе, д. 2/1, стр. 1",
+        "postal_code": "105122",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.79993,
+          55.81129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "name": "McDonald’s",
+        "address": "Можайское шоссе, д. 43/1, стр. 2",
+        "postal_code": "121354",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.43024,
+          55.71956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "name": "McDonald’s",
+        "address": "ул. Зеленодольская, д. 38",
+        "postal_code": "109443",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.76683,
+          55.70631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "name": "McDonald’s",
+        "address": "ул. Лескова, д. 1",
+        "postal_code": "127349",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.58829,
+          55.89367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "name": "McDonald’s",
+        "address": "ул. Бутырская, д. 77, стр. 2",
+        "postal_code": "127015",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.582049,
+          55.804388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "name": "McDonald’s",
+        "address": "проспект Маршала Жукова, д. 31, корп. 2",
+        "postal_code": "123423",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.47902,
+          55.775064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "name": "McDonald’s",
+        "address": "ул. Грина, д. 5А",
+        "postal_code": "117216",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.57486,
+          55.56168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "name": "McDonald’s",
+        "address": "Ленинский проспект, д. 111/2",
+        "postal_code": "119421",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.51462,
+          55.66463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "name": "McDonald’s",
+        "address": "Коломенский проезд, д. 7Б",
+        "postal_code": "115487",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.658468,
+          55.667573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "name": "McDonald’s",
+        "address": "ул. Митинская, д. 40, корп. 3",
+        "postal_code": "125430",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.36142,
+          55.84815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "name": "McDonald’s",
+        "address": "ул. Милашенкова, д. 4Д",
+        "postal_code": "127322",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.588,
+          55.82345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "name": "McDonald’s",
+        "address": "ул. Матвеевская, д. 9",
+        "postal_code": "119517",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.45893,
+          55.70361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "name": "McDonald’s",
+        "address": "ул. Маршала Катукова, д. 19",
+        "postal_code": "123181",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.40979,
+          55.80747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "name": "McDonald’s",
+        "address": "ул. Люблинская, д. 165, корп. 1А",
+        "postal_code": "109652",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.745951,
+          55.650104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "name": "McDonald’s",
+        "address": "Рязанский проспект, д. 32, корп. 2",
+        "postal_code": "109377",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.79031,
+          55.71962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "name": "McDonald’s",
+        "address": "ул. Шереметьевская, д. 20",
+        "postal_code": "129594",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62045,
+          55.80046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "name": "McDonald’s",
+        "address": "ул. Мясницкая, д. 30/1/2, стр. 1",
+        "postal_code": "101000",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6342,
+          55.76098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "name": "McDonald’s",
+        "address": "Боровское шоссе, д. 38",
+        "postal_code": "119634",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.36041,
+          55.63963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "name": "McDonald’s",
+        "address": "Комсомольский проспект, д. 28",
+        "postal_code": "119146",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.56954,
+          55.72223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "name": "McDonald’s",
+        "address": "Малая Сухаревская площадь, д. 12",
+        "postal_code": "127273",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.63162,
+          55.77032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "name": "McDonald’s",
+        "address": "ул. Таганская, д. 1, стр. 1",
+        "postal_code": "109147",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.65414,
+          55.7433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 41,
+        "name": "McDonald’s",
+        "address": "Дмитровское шоссе, д. 89Б, стр. 1",
+        "postal_code": "127486",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.54958,
+          55.87484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 42,
+        "name": "McDonald’s",
+        "address": "Свободный проспект, д. 35Б",
+        "postal_code": "111396",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.818353,
+          55.752754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "name": "McDonald’s",
+        "address": "Хорошёвское шоссе, д. 35А, стр. 1",
+        "postal_code": "123007",
+        "city": "Москва",
+        "company": "ЗАО «Москва-Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.52041,
+          55.7797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "name": "McDonald’s",
+        "address": "ул. Ладожская, д. 1/2",
+        "postal_code": "105005",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67799,
+          55.76815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 45,
+        "name": "McDonald’s",
+        "address": "Варшавское шоссе, д. 143А",
+        "postal_code": "117405",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.59513,
+          55.58476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 46,
+        "name": "McDonald’s",
+        "address": "проспект Мира, д. 123А",
+        "postal_code": "129223",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.642411,
+          55.82757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 47,
+        "name": "McDonald’s",
+        "address": "Дмитровское шоссе, д. 89",
+        "postal_code": "127486",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.55028,
+          55.87531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 48,
+        "name": "McDonald’s",
+        "address": "Манежная площадь, д. 1, стр. 2",
+        "postal_code": "125009",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61788,
+          55.75444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 49,
+        "name": "McDonald’s",
+        "address": "ул. Миклухо-Маклая, д. 32А",
+        "postal_code": "117279",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.57368,
+          55.63589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 50,
+        "name": "McDonald’s",
+        "address": "ул. Вавилова, д. 66, стр. 1",
+        "postal_code": "119261",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.51547,
+          55.6903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 51,
+        "name": "McDonald’s",
+        "address": "Ярославское шоссе, д. 54",
+        "postal_code": "129337",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67554,
+          55.85068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 52,
+        "name": "McDonald’s",
+        "address": "ул. Большая Тульская, д. 2",
+        "postal_code": "115191",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "address_point_from_prior_geocoding",
+        "coordinate_accuracy": "approximate address point",
+        "note": "Координата из ранее подготовленной адресной привязки; проверить при крупном масштабе."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62077,
+          55.709018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 53,
+        "name": "McDonald’s",
+        "address": "ул. Перерва, д. 43, корп. 1",
+        "postal_code": "109341",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.74025,
+          55.65025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 54,
+        "name": "McDonald’s",
+        "address": "ул. Профсоюзная, д. 61А",
+        "postal_code": "117420",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.54974,
+          55.66474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 55,
+        "name": "McDonald’s",
+        "address": "ул. Профсоюзная, д. 56",
+        "postal_code": "117393",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.53518,
+          55.64416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 56,
+        "name": "McDonald’s",
+        "address": "ул. Кировоградская, д. 14",
+        "postal_code": "117587",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6098,
+          55.61007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 57,
+        "name": "McDonald’s",
+        "address": "ул. Широкая, д. 13А",
+        "postal_code": "127224",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.66467,
+          55.88049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 58,
+        "name": "McDonald’s",
+        "address": "Рязанский проспект, д. 2, корп. 2",
+        "postal_code": "109052",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.68043,
+          55.74158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 59,
+        "name": "McDonald’s",
+        "address": "Варшавское шоссе, д. 87Б",
+        "postal_code": "117556",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.60521,
+          55.61968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 60,
+        "name": "McDonald’s",
+        "address": "ул. Вешняковская, д. 22А",
+        "postal_code": "111395",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.82047,
+          55.7204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 61,
+        "name": "McDonald’s",
+        "address": "ул. Пришвина, д. 22",
+        "postal_code": "127560",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.59022,
+          55.88523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 62,
+        "name": "McDonald’s",
+        "address": "ул. Хабаровская, д. 15",
+        "postal_code": "107065",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.81966,
+          55.81509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 63,
+        "name": "McDonald’s",
+        "address": "Севастопольский проспект, д. 11Е",
+        "postal_code": "117447",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.60043,
+          55.65011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 64,
+        "name": "McDonald’s",
+        "address": "Рублёвское шоссе, д. 62",
+        "postal_code": "121609",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.39043,
+          55.75018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 65,
+        "name": "McDonald’s",
+        "address": "ул. Большая Черёмушкинская, д. 1",
+        "postal_code": "117447",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.59993,
+          55.65026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 66,
+        "name": "McDonald’s",
+        "address": "ул. Венёвская, д. 4",
+        "postal_code": "117042",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.53985,
+          55.54021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 67,
+        "name": "McDonald’s",
+        "address": "проспект Мира, д. 97",
+        "postal_code": "129085",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62975,
+          55.79961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 68,
+        "name": "McDonald’s",
+        "address": "ул. Кировоградская, д. 9, корп. 4, стр. 3",
+        "postal_code": "117587",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.60965,
+          55.60977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 69,
+        "name": "McDonald’s",
+        "address": "Мичуринский проспект, Олимпийская деревня, д. 3, корп. 1",
+        "postal_code": "119602",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.48107,
+          55.66441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 70,
+        "name": "McDonald’s",
+        "address": "проспект Вернадского, д. 6",
+        "postal_code": "119311",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.53036,
+          55.68962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 71,
+        "name": "McDonald’s",
+        "address": "ул. Маршала Василевского, д. 17",
+        "postal_code": "123182",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.46994,
+          55.79971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 72,
+        "name": "McDonald’s",
+        "address": "Алтуфьевское шоссе, д. 24, корп. 1",
+        "postal_code": "127562",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.60038,
+          55.89034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 73,
+        "name": "McDonald’s",
+        "address": "ул. Щукинская, д. 42",
+        "postal_code": "123182",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.47035,
+          55.79961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 74,
+        "name": "McDonald’s",
+        "address": "Багратионовский проезд, д. 5",
+        "postal_code": "121087",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.47989,
+          55.74021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 75,
+        "name": "McDonald’s",
+        "address": "Каширское шоссе, д. 12А",
+        "postal_code": "115230",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61966,
+          55.6653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 76,
+        "name": "McDonald’s",
+        "address": "проспект Андропова, д. 8",
+        "postal_code": "115432",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.66041,
+          55.70019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 77,
+        "name": "McDonald’s",
+        "address": "87-й км МКАД, д. 8",
+        "postal_code": "127543",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.59041,
+          55.89984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 78,
+        "name": "McDonald’s",
+        "address": "ул. Борисовские пруды, д. 8А",
+        "postal_code": "115211",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.73956,
+          55.64035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 79,
+        "name": "McDonald’s",
+        "address": "Новоясеневский проспект, д. 1",
+        "postal_code": "117574",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.51984,
+          55.61001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 80,
+        "name": "McDonald’s",
+        "address": "ул. Братиславская, д. 16, корп. 1",
+        "postal_code": "109451",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.74959,
+          55.65017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 81,
+        "name": "McDonald’s",
+        "address": "ул. Красного Маяка, д. 2Б",
+        "postal_code": "117519",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.60961,
+          55.60982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 82,
+        "name": "McDonald’s",
+        "address": "ул. Большая Тульская, д. 13",
+        "postal_code": "115191",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62082,
+          55.70878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 83,
+        "name": "McDonald’s",
+        "address": "ул. Фестивальная, д. 2А",
+        "postal_code": "125565",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.48036,
+          55.85026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 84,
+        "name": "McDonald’s",
+        "address": "Ореховый бульвар, д. 22А",
+        "postal_code": "115573",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.71956,
+          55.6099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 85,
+        "name": "McDonald’s",
+        "address": "Каширское шоссе, д. 14",
+        "postal_code": "115230",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61986,
+          55.66535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 86,
+        "name": "McDonald’s",
+        "address": "г. Зеленоград, Крюковская площадь, д. 1",
+        "postal_code": "124575",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.17522,
+          55.96985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 87,
+        "name": "McDonald’s",
+        "address": "Лермонтовский проспект, д. 19, корп. 2",
+        "postal_code": "109153",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8495,
+          55.70547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 88,
+        "name": "McDonald’s",
+        "address": "ул. 9-я Парковая, д. 62",
+        "postal_code": "105215",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.82021,
+          55.80458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 89,
+        "name": "McDonald’s",
+        "address": "Дмитровское шоссе, д. 163А, корп. 1",
+        "postal_code": "127495",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.53977,
+          55.90014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 90,
+        "name": "McDonald’s",
+        "address": "ул. Сходненская, д. 56",
+        "postal_code": "125363",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4355,
+          55.84979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 91,
+        "name": "McDonald’s",
+        "address": "ул. Шарикоподшипниковская, д. 11, стр. 5",
+        "postal_code": "115088",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.68003,
+          55.70967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 92,
+        "name": "McDonald’s",
+        "address": "ул. Профсоюзная, д. 118",
+        "postal_code": "117437",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.54965,
+          55.62002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 93,
+        "name": "McDonald’s",
+        "address": "Ореховый бульвар, д. 15",
+        "postal_code": "115563",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.71856,
+          55.61207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 94,
+        "name": "McDonald’s",
+        "address": "ул. Лобненская, д. 4А",
+        "postal_code": "127644",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.54984,
+          55.90038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 95,
+        "name": "McDonald’s",
+        "address": "ул. Кожевническая, д. 8/4, стр. 1",
+        "postal_code": "115114",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.64955,
+          55.73036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 96,
+        "name": "McDonald’s",
+        "address": "ул. Миклухо-Маклая, д. 36А",
+        "postal_code": "117279",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.57426,
+          55.63548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 97,
+        "name": "McDonald’s",
+        "address": "Локомотивный проезд, д. 4",
+        "postal_code": "127238",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5904,
+          55.83974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 98,
+        "name": "McDonald’s",
+        "address": "Пресненская набережная, д. 2",
+        "postal_code": "123112",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.54037,
+          55.74985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 99,
+        "name": "McDonald’s",
+        "address": "ул. Профсоюзная, д. 129А",
+        "postal_code": "117574",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.51971,
+          55.6101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 100,
+        "name": "McDonald’s",
+        "address": "ул. Снежная, д. 27",
+        "postal_code": "129323",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6403,
+          55.84978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 101,
+        "name": "McDonald’s",
+        "address": "проспект Мира, д. 119, стр. 547",
+        "postal_code": "129223",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6423,
+          55.82713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 102,
+        "name": "McDonald’s",
+        "address": "ул. Героев Панфиловцев, д. 7",
+        "postal_code": "125480",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.43955,
+          55.84987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 103,
+        "name": "McDonald’s",
+        "address": "ул. Мастеркова, д. 6",
+        "postal_code": "115280",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.66952,
+          55.71027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 104,
+        "name": "McDonald’s",
+        "address": "ул. Сергия Радонежского, д. 29–31, стр. 1",
+        "postal_code": "105120",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.66972,
+          55.74978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 105,
+        "name": "McDonald’s",
+        "address": "ул. Чертановская, д. 20, сооружение 3",
+        "postal_code": "117525",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.60025,
+          55.60982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 106,
+        "name": "McDonald’s",
+        "address": "МКАД, 104-й км, д. 6",
+        "postal_code": "105523",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.84997,
+          55.80999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 107,
+        "name": "McDonald’s",
+        "address": "ул. Люблинская, д. 66, корп. 1",
+        "postal_code": "109382",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.71964,
+          55.67957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 108,
+        "name": "McDonald’s",
+        "address": "ул. Старокачаловская, д. 5А",
+        "postal_code": "117216",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.57463,
+          55.56183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 109,
+        "name": "McDonald’s",
+        "address": "ул. Снежная, д. 16, корп. 1",
+        "postal_code": "129323",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.63986,
+          55.85048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 110,
+        "name": "McDonald’s",
+        "address": "ул. 1-я Останкинская, д. 55",
+        "postal_code": "129515",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.64013,
+          55.82022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 111,
+        "name": "McDonald’s",
+        "address": "Мичуринский проспект, д. 21А",
+        "postal_code": "121357",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.48358,
+          55.73568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 112,
+        "name": "McDonald’s",
+        "address": "ул. Борисовские пруды, д. 26, корп. 2",
+        "postal_code": "115612",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.74997,
+          55.62998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 113,
+        "name": "McDonald’s",
+        "address": "Каширское шоссе, д. 26",
+        "postal_code": "115522",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.64957,
+          55.64955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 114,
+        "name": "McDonald’s",
+        "address": "мкр. Северное Чертаново, д. 1А",
+        "postal_code": "117648",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.59026,
+          55.62034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 115,
+        "name": "McDonald’s",
+        "address": "ул. Малая Юшуньская, д. 1, корп. 1",
+        "postal_code": "117303",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.58955,
+          55.64953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 116,
+        "name": "McDonald’s",
+        "address": "Чонгарский бульвар, д. 19",
+        "postal_code": "117452",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.62026,
+          55.64994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 117,
+        "name": "McDonald’s",
+        "address": "ул. Маршала Бирюзова, д. 32",
+        "postal_code": "123060",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4901,
+          55.77996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 118,
+        "name": "McDonald’s",
+        "address": "Головинское шоссе, д. 5, корп. 1",
+        "postal_code": "125212",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5196,
+          55.84012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 119,
+        "name": "McDonald’s",
+        "address": "Староватутинский проезд, д. 14",
+        "postal_code": "129281",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.63022,
+          55.87031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 120,
+        "name": "McDonald’s",
+        "address": "ул. Липецкая, д. 2, корп. 7",
+        "postal_code": "115404",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67029,
+          55.57969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 121,
+        "name": "McDonald’s",
+        "address": "Ходынский бульвар, д. 4",
+        "postal_code": "125252",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.53005,
+          55.78996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 122,
+        "name": "McDonald’s",
+        "address": "21-й км Калужского шоссе, ТРЦ «МЕГА»",
+        "postal_code": "108841",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.48044,
+          55.60492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 123,
+        "name": "McDonald’s",
+        "address": "пос. Сосенское, ж/д Дубровка, ул. Сосновая, д. 2",
+        "postal_code": "142730",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.44011,
+          55.56994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 124,
+        "name": "McDonald’s",
+        "address": "пос. Московский, д. Говорово, МКАД 47-й км, стр. 20",
+        "postal_code": "108811",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.43003,
+          55.60971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 125,
+        "name": "McDonald’s",
+        "address": "пос. Внуково, ул. Центральная, д. 8Б",
+        "postal_code": "119027",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.29031,
+          55.61041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 126,
+        "name": "McDonald’s",
+        "address": "д. Десна, ул. Рябиновая, д. 15, стр. 1",
+        "postal_code": "108818",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.35045,
+          55.49993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 127,
+        "name": "McDonald’s",
+        "address": "Аминьевское шоссе, д. 6",
+        "postal_code": "119530",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.45013,
+          55.6997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 128,
+        "name": "McDonald’s",
+        "address": "г. Зеленоград, корп. 2309А",
+        "postal_code": "124365",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.18002,
+          55.97839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 129,
+        "name": "McDonald’s",
+        "address": "Новоясеневский проспект, д. 7",
+        "postal_code": "117588",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5352,
+          55.60461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 130,
+        "name": "McDonald’s",
+        "address": "ул. 3-я Парковая, д. 24",
+        "postal_code": "105043",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.79951,
+          55.7929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 131,
+        "name": "McDonald’s",
+        "address": "Кутузовский проспект, д. 57",
+        "postal_code": "121170",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.52987,
+          55.74104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 132,
+        "name": "McDonald’s",
+        "address": "Хорошёвское шоссе, вл. 27",
+        "postal_code": "123007",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5204,
+          55.77994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 133,
+        "name": "McDonald’s",
+        "address": "ул. Кантемировская, д. 47",
+        "postal_code": "115477",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.66005,
+          55.63953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 134,
+        "name": "McDonald’s",
+        "address": "ул. Измайловский Вал, д. 2",
+        "postal_code": "105318",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.71996,
+          55.78242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 135,
+        "name": "McDonald’s",
+        "address": "Ленинградский проспект, д. 36",
+        "postal_code": "125167",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.56022,
+          55.78139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 136,
+        "name": "McDonald’s",
+        "address": "Кронштадтский бульвар, д. 3А",
+        "postal_code": "125212",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5198,
+          55.83983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 137,
+        "name": "McDonald’s",
+        "address": "площадь Тверская Застава, д. 2, стр. 2",
+        "postal_code": "125047",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5832,
+          55.77675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 138,
+        "name": "McDonald’s",
+        "address": "ул. Электродная, д. 2, стр. 32",
+        "postal_code": "111524",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.74753,
+          55.75294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 139,
+        "name": "McDonald’s",
+        "address": "Новый Арбат, д. 5",
+        "postal_code": "119019",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.59027,
+          55.75153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 140,
+        "name": "McDonald’s",
+        "address": "Ленинградский проспект, д. 62А",
+        "postal_code": "125167",
+        "city": "Москва",
+        "company": "ООО «Макдоналдс»",
+        "reference_date": "2021-06-14",
+        "source": "Приложение к правилам рекламной акции McDonald’s от 14.06.2021",
+        "coordinate_method": "approximate_postcode_area",
+        "coordinate_accuracy": "approximate, neighborhood/postcode level",
+        "note": "Координата ориентировочная; для учебной карты общего распределения. Не использовать для навигации."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.55983,
+          55.78088
+        ]
+      }
+    }
+  ]
+}
